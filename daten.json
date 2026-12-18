@@ -1,0 +1,134 @@
+{
+ "firma": "Cusanus Gärten",
+ "stelle": "Facharbeiter GaLaBau (m/w/d)",
+ "ort": "Freising",
+ "plz": "85356",
+ "branche": "galabau",
+ "stelle_id": 1487,
+ "farbe_primary": "#00735A",
+ "farbe_secondary": "#82B718",
+ "region_badge": "Freising & Umgebung",
+ "benefit_top": "Keine Montageeinsätze mit Übernachtung",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Keine Montageeinsätze mit Übernachtung",
+  "Gute Bezahlung: faire Vergütung mit pünktlicher Auszahlung",
+  "Moderne Ausstattung: hochwertige Maschinen und Werkzeuge",
+  "Vielfältige Projekte von kleinen Gärten bis zu großen Anlagen",
+  "Weiterbildung und Kostenübernahme für berufliche Zertifizierungen",
+  "Flexible Arbeitszeitmodelle für eine bessere Work-Life-Balance",
+  "Menschlich, kollegial, wertschätzend: familiär, offen und auf Augenhöhe",
+  "Betriebsausflüge und Teamevents",
+  "Firmenhandy, vermögenswirksame Leistungen, Sonderkonditionen bei Versicherungen"
+ ],
+ "aufgaben": [
+  "Du setzt anspruchsvolle Garten- und Landschaftsbauprojekte um",
+  "Du baust und gestaltest hochwertige Privatgärten und Außenanlagen",
+  "Pflaster- und Natursteinarbeiten sowie Bau von Terrassen, Wegen und Mauern",
+  "Pflanzarbeiten, Rasenflächen und Beete",
+  "Bau von Treppen, Einfassungen und weiteren Gartenelementen",
+  "Pflege und Weiterentwicklung bestehender Gartenanlagen",
+  "Du bedienst und pflegst Maschinen und Geräte",
+  "Du arbeitest im Team und eigenständig auf der Baustelle"
+ ],
+ "anforderung": "Du hast eine abgeschlossene Ausbildung als Gärtner (m/w/d) und den Führerschein Klasse B. Du arbeitest gern draußen, packst mit an, hast Freude an der Arbeit und Teamgeist und arbeitest zuverlässig und selbstständig. Start ab 01.02.2027.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Gärtner / Landschaftsgärtner",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Meister / Techniker",
+     "icon": "🏅"
+    },
+    {
+     "label": "Ausgelernt mit Berufserfahrung",
+     "icon": "🌿"
+    },
+    {
+     "label": "Gerade ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Erfahrung im GaLaBau",
+   "icon": "💪",
+   "qualifikationen": [
+    {
+     "label": "Mehr als 5 Jahre Erfahrung",
+     "icon": "💪"
+    },
+    {
+     "label": "2–5 Jahre Erfahrung",
+     "icon": "📈"
+    },
+    {
+     "label": "Unter 2 Jahre Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1994",
+    "label": "gegründet"
+   }
+  ],
+  "text": "Cusanus Gärten aus Freising gibt es seit 1994. Das Team setzt anspruchsvolle Projekte um, von hochwertigen Privatgärten über Pflaster- und Natursteinarbeiten bis zur Pflege bestehender Gartenanlagen. Der Umgang ist respektvoll und auf Augenhöhe, mit echten Entwicklungsmöglichkeiten."
+ },
+ "kunde_tab": "157 Cusanus Gaerten",
+ "quelle": "https://cusanus-gaerten.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-team.jpg",
+ "bilder": [
+  "img/portal/lp-01-steinsaege.jpg",
+  "img/portal/lp-02-minibagger.jpg",
+  "img/portal/lp-03-anpacken.jpg",
+  "img/portal/lp-04-poolgarten.jpg",
+  "img/portal/lp-05-treppe-sauna.jpg",
+  "img/portal/lp-06-gartenweg.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Freising (85356)"
+ },
+ "meta_geo": [
+  "Meichelbeckstraße 9, 85356 Freising"
+ ]
+}
